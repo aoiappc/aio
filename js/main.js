@@ -170,6 +170,33 @@
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
+  /* ---------- הגדלת צילומי מסך בלחיצה ---------- */
+  var shots = document.querySelectorAll('img.tool-shot[data-large]');
+  if (shots.length) {
+    document.body.insertAdjacentHTML('beforeend',
+      '<div class="modal lightbox" id="shot-modal" role="dialog" aria-modal="true" aria-label="צילום מסך מוגדל" hidden>' +
+      '  <div class="modal-backdrop" data-close></div>' +
+      '  <figure class="lightbox-fig"><img alt="" data-close><figcaption></figcaption></figure>' +
+      '  <button type="button" class="modal-close" data-close aria-label="סגירת התמונה המוגדלת">×</button>' +
+      '</div>');
+    var lb = document.getElementById('shot-modal');
+    var lbImg = lb.querySelector('img'), lbCap = lb.querySelector('figcaption');
+    Array.prototype.forEach.call(shots, function (img) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'shot-zoom';
+      btn.setAttribute('data-open', 'shot-modal');
+      btn.setAttribute('aria-label', 'הגדלת התמונה: ' + img.alt);
+      img.parentNode.insertBefore(btn, img);
+      btn.appendChild(img);
+      btn.insertAdjacentHTML('beforeend', '<span class="zoom-hint" aria-hidden="true">🔍 לחצו להגדלה</span>');
+      btn.addEventListener('click', function () {
+        lbImg.src = img.getAttribute('data-large');
+        lbCap.textContent = img.alt;
+      });
+    });
+  }
+
   // פתיחה ישירה מקישור, לדוגמה index.html#trial
   if (location.hash === '#trial') openModal('trial-modal');
   if (location.hash === '#contact') openModal('contact-modal');
