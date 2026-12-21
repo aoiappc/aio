@@ -18,7 +18,7 @@
 <header class="site-header">
   <nav class="nav container" aria-label="ניווט ראשי">
     <a class="brand" href="index.html" aria-label="AIO, לדף הבית">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1CBEC9"/><path d="M14 34l10-20 10 20M18 27h12" stroke="#020940" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" fill="none" stroke="#1CBEC9" stroke-width="3"/><circle cx="17.5" cy="19" r="5" fill="#1CBEC9"/><circle cx="30.5" cy="19" r="5" fill="#fff"/><circle cx="24" cy="31" r="5" fill="#1CBEC9"/></svg>
       <span><strong>AIO</strong><small>All In One</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="פתיחת תפריט">☰</button>
@@ -40,6 +40,7 @@
     <div class="container">
       <h1 id="page-title">הכלים במערכת AIO</h1>
       <p>13 כלים בארבעה תחומים, בדיוק כמו בתפריט המערכת: עבודה שוטפת, לקוחות ומלאי, נתונים וניהול מערכת. ובנוסף פורטל שבו הלקוחות פותחים קריאות בעצמם.</p>
+      <p class="shots-note" style="color:rgba(255,255,255,.75)">התמונות מבוססות על מסכי המערכת. השמות, הלקוחות והנתונים בהן לדוגמה.</p>
     </div>
   </section>
 
@@ -79,13 +80,17 @@
           <li>הצגת מחירון ותנאי ביטול, והסכמת הלקוח לפני שמתחילים</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>פתיחת קריאת שירות</h4>
-          <p style="color:var(--muted);font-size:13px;margin:0">שלב 1 מתוך 3: אימות טלפון</p>
-          <div class="bar"><i style="width:33%"></i></div>
-          <div style="margin:0 0 10px"><div style="font-weight:600;color:var(--navy);font-size:15px;margin-bottom:6px">טלפון נייד</div><div style="border:1px solid #7d8799;border-radius:6px;padding:10px 14px">050-1234567</div></div>
-          <span class="btn btn-primary btn-block">שלח לי קוד</span>
+      <div class="tool-visual">
+        <div class="shot s-phone" role="img" aria-label="מסך פתיחת קריאה בנייד: שלב 1 מתוך 3, אימות מספר טלפון בקוד SMS">
+          <div class="shot-body">
+            <h5>פתיחת קריאת שירות</h5>
+            <div class="s-steps"><i class="on"></i><i></i><i></i></div>
+            <span class="muted">שלב 1 מתוך 3: אימות טלפון</span>
+            <span class="muted" style="color:#e9ebf3">טלפון נייד</span>
+            <div class="s-input" style="color:#fff;direction:ltr;text-align:right">050-1234567</div>
+            <span class="s-btn blue" style="text-align:center;padding:8px">שלחו לי קוד</span>
+            <div class="s-card muted">אחרי האימות: בחירת סוג טיפול (טלפוני, מרחוק או טכנאי באתר), מחירון ותנאי ביטול.</div>
+          </div>
         </div>
       </div>
     </section>
@@ -106,13 +111,25 @@
           <li>שעון לכל קריאה שמראה כמה זמן היא פתוחה</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>רשימת קריאות</h4>
-          <div class="line"><span>#10634 סורק ברקודים</span><span class="st open" style="width:64px">פתוח</span></div>
-          <div class="line"><span>#10633 מדפסת קבלות</span><span class="st team" style="width:64px">מצוות</span></div>
-          <div class="line"><span>#10630 מדפסת תקולה</span><span class="st prog" style="width:64px">בטיפול</span></div>
-          <div class="line"><span>#10563 התקנת קופה</span><span class="st chk" style="width:64px">בדוק</span></div>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך רשימת הקריאות: מדדים בראש המסך ורשימת קריאות עם סטטוס וטכנאי משויך">
+          <div class="shot-bar"><i></i><i></i><i></i><span>קריאות שירות</span></div>
+          <div class="shot-body">
+            <div class="s-row"><span class="s-btn blue">+ קריאה חדשה</span><div class="s-input grow">חיפוש רשת, אתר, סניף או מחשב...</div></div>
+            <div class="s-kpis" style="--cols:4">
+              <div class="s-card"><small>פתוחות</small><b>3</b></div>
+              <div class="s-card"><small>מצוות</small><b>3</b></div>
+              <div class="s-card"><small>בטיפול</small><b>1</b></div>
+              <div class="s-card"><small>מתוזמנות להיום</small><b>6</b></div>
+            </div>
+            <div class="s-list">
+              <div class="hd"><span style="width:44px">מספר</span><span class="grow">לקוח / תקלה</span><span style="width:52px">סטטוס</span><span style="width:24px"></span></div>
+              <div><b style="width:44px;color:#8fb4ff">10634</b><span class="grow">סופר העיר · קופה לא עולה</span><span class="st open" style="width:52px">פתוח</span><span style="width:24px"></span></div>
+              <div><b style="width:44px;color:#8fb4ff">10633</b><span class="grow">אופנה פלוס · מדפסת קבלות</span><span class="st team" style="width:52px">מצוות</span><span class="av green"><svg><use href="#i-avatar"/></svg></span></div>
+              <div><b style="width:44px;color:#8fb4ff">10632</b><span class="grow">קפה הנמל · סורק ברקודים</span><span class="st prog" style="width:52px">בטיפול</span><span class="av cyan"><svg><use href="#i-avatar"/></svg></span></div>
+              <div><b style="width:44px;color:#8fb4ff">10563</b><span class="grow">בית העסק · התקנה 09:00</span><span class="st chk" style="width:52px">בדוק</span><span class="av orange"><svg><use href="#i-avatar"/></svg></span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -129,12 +146,19 @@
           <li>מעבר מהלוח ישירות לכרטיס הקריאה</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>יום ב׳, 21.12</h4>
-          <div class="line"><span>09:00 התקנת קופה C10 · חולון</span><span class="chip">רון ש.</span></div>
-          <div class="line"><span>11:30 תחזוקת שרת · מודיעין</span><span class="chip">אבי מ.</span></div>
-          <div class="line"><span>14:00 התקנת מצלמות · אופקים</span><span class="chip">דנה כ.</span></div>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך לוח השנה בתצוגה חודשית: קריאות מתוזמנות בכל יום, צבועות לפי סטטוס, עם שם הטכנאי">
+          <div class="shot-bar"><i></i><i></i><i></i><span>לוח שנה</span></div>
+          <div class="shot-body">
+            <div class="s-row"><h5 class="grow">לוח שנה קריאות</h5><div class="s-tabs"><span class="on">חודש</span><span>שבוע</span><span>יום</span></div></div>
+            <div class="s-row muted" style="flex-wrap:wrap;gap:4px 10px"><span class="s-row" style="gap:4px"><i class="s-dot" style="--c:#e05252"></i>פתוח</span><span class="s-row" style="gap:4px"><i class="s-dot" style="--c:#7c4dff"></i>מצוות</span><span class="s-row" style="gap:4px"><i class="s-dot" style="--c:#2f9bd6"></i>בדרך</span><span class="s-row" style="gap:4px"><i class="s-dot" style="--c:#3b6cf0"></i>בטיפול</span><span class="s-row" style="gap:4px"><i class="s-dot" style="--c:#e08a2c"></i>מושהה</span></div>
+            <div class="s-cal">
+              <div class="day"><small>יום א׳ · 6</small><span class="s-holiday">חנוכה: נר ג׳</span><div class="s-ev"><b>התקנת קופה C20</b><span>יוסי לוי</span></div><div class="s-ev" style="--c:#e05252"><b>מדפסת לא מדפיסה</b><span>דנה כהן</span></div></div>
+              <div class="day"><small>יום ב׳ · 7</small><span class="s-holiday">חנוכה: נר ד׳</span><div class="s-ev"><b>מסירת קופה חדשה</b><span>דנה כהן</span></div><div class="s-ev" style="--c:#2f9bd6"><b>החלפת מסך</b><span>אבי מזרחי</span></div><span class="muted">+1 נוספים</span></div>
+              <div class="day today"><small>יום ג׳ · 8</small><span class="s-holiday">חנוכה: נר ה׳</span><div class="s-ev" style="--c:#3b6cf0"><b>התקנת קופה C20</b><span>יוסי לוי</span></div><div class="s-ev"><b>סיבוס · הקפה</b><span>רון שגיא</span></div></div>
+              <div class="day"><small>יום ד׳ · 9</small><span class="s-holiday">חנוכה: נר ו׳</span><div class="s-ev" style="--c:#e08a2c"><b>החלפת סורק</b><span>מיכל בר</span></div><span class="muted">+2 נוספים</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -151,15 +175,28 @@
           <li>ניווט בלחיצה מהנייד</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <svg viewBox="0 0 320 220" style="width:100%;max-width:340px;direction:ltr">
-          <rect width="320" height="220" rx="12" fill="#0f1a5c"/>
-          <path d="M20 180 C80 150 90 90 150 100 S250 60 300 30" stroke="#2b3a8f" stroke-width="10" fill="none"/>
-          <path d="M60 30 L110 200 M200 10 L240 210" stroke="#2b3a8f" stroke-width="6"/>
-          <path d="M70 160 L150 100 L230 70" stroke="#1CBEC9" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
-          <circle cx="70" cy="160" r="9" fill="#1CBEC9"/><circle cx="150" cy="100" r="9" fill="#d93636"/><circle cx="230" cy="70" r="9" fill="#d93636"/>
-          <rect x="182" y="150" width="120" height="44" rx="8" fill="#fff"/><text x="290" y="170" font-size="12" text-anchor="end" fill="#020940" font-family="Heebo, Arial">יוסי · 2 קריאות</text><text x="290" y="186" font-size="11" text-anchor="end" fill="#5b6475" font-family="Heebo, Arial">מסלול 34 ק"מ</text>
-        </svg>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך מפת קריאות וטכנאים: קריאות פתוחות וטכנאים על המפה, וכרטיס לכל טכנאי עם שעת יציאה והגעה">
+          <div class="shot-bar"><i></i><i></i><i></i><span>מפה ומסלולים</span></div>
+          <div class="shot-body">
+            <div class="s-row" style="flex-wrap:wrap"><h5 class="grow">מפת קריאות וטכנאים</h5><span class="s-pill gray">8 פתוחות</span><span class="s-pill purple">3 בפעילות</span><span class="s-pill green">7 נסגרו היום</span></div>
+            <div class="s-map">
+              <svg viewBox="0 0 200 170" aria-hidden="true">
+                <rect width="200" height="170" fill="#eef0e4"/>
+                <path d="M0 0 H70 C62 40 58 70 48 100 C40 125 30 150 22 170 H0 Z" fill="#aad3df"/>
+                <path d="M150 60 C148 90 152 120 146 160 L156 160 C160 120 158 90 160 60 Z" fill="#aad3df"/>
+                <path d="M60 30 C90 40 120 35 180 20 M45 110 C90 100 130 110 190 95 M80 0 C85 60 95 120 100 170" stroke="#d9c9a3" stroke-width="2" fill="none"/>
+                <g fill="#e2808f"><rect x="74" y="24" width="9" height="9" transform="rotate(45 78 28)"/><rect x="54" y="92" width="9" height="9" transform="rotate(45 58 96)"/><rect x="40" y="128" width="9" height="9" transform="rotate(45 44 132)"/><rect x="140" y="122" width="9" height="9" transform="rotate(45 144 126)"/></g>
+                <g><path d="M96 20c-5 0-9 4-9 9 0 7 9 15 9 15s9-8 9-15c0-5-4-9-9-9z" fill="#2fb34a"/><path d="M64 46c-5 0-9 4-9 9 0 7 9 15 9 15s9-8 9-15c0-5-4-9-9-9z" fill="#9b3fe0"/><path d="M68 74c-5 0-9 4-9 9 0 7 9 15 9 15s9-8 9-15c0-5-4-9-9-9z" fill="#2fb34a"/><path d="M76 100c-5 0-9 4-9 9 0 7 9 15 9 15s9-8 9-15c0-5-4-9-9-9z" fill="#9b3fe0"/></g>
+              </svg>
+              <div style="display:grid;gap:6px;align-content:start">
+                <div class="s-tech"><b>יוסי לוי</b><span class="s-pill purple" style="justify-self:start;background:#6d45e0">בטיפול</span><span class="muted">קריאה #10563 · אופנה פלוס</span><span class="muted">יצא 11:56 · הגיע 13:03</span></div>
+                <div class="s-tech"><b>דנה כהן</b><span class="muted">קריאה #10627 · קפה הנמל</span><span class="muted">יצא 12:37 · הגיע 13:10</span></div>
+              </div>
+            </div>
+            <div class="s-row" style="flex-wrap:wrap;gap:4px"><span class="s-pill gray">אבי מזרחי</span><span class="s-pill blue">יוסי לוי</span><span class="s-pill blue">דנה כהן</span><span class="s-pill gray">רון שגיא</span><span class="s-pill gray">מיכל בר</span></div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -174,12 +211,21 @@
           <li>החלפות בין טכנאים</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>תורנויות השבוע</h4>
-          <div class="line"><span>א׳–ב׳ ערב</span><span class="chip">יוסי ל.</span></div>
-          <div class="line"><span>ג׳–ה׳ ערב</span><span class="chip">דנה כ.</span></div>
-          <div class="line"><span>סוף שבוע</span><span class="chip">אבי מ.</span></div>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך התורנויות: יצירת ימי תורנות לטווח תאריכים, מילוי אוטומטי, וטבלה עם שני כוננים לכל יום וסטטוס פורסם">
+          <div class="shot-bar"><i></i><i></i><i></i><span>תורנויות</span></div>
+          <div class="shot-body">
+            <div class="s-card s-row"><span class="grow">טכנאים בסבב התורנויות</span><span class="s-pill blue">7</span></div>
+            <div class="s-card s-row"><span class="grow">חלוקת עומס הוגנת</span><span class="s-pill orange">פער של 3 תורנויות</span></div>
+            <div class="s-row" style="flex-wrap:wrap"><span class="s-btn blue">צור ימי תורנות לטווח</span><span class="s-btn ghost">מלא את השאר אוטומטית</span></div>
+            <div class="s-list">
+              <div class="hd"><span style="width:62px">תאריך</span><span class="grow">כונן 1</span><span class="grow">כונן 2</span><span style="width:44px">סטטוס</span></div>
+              <div><b style="width:62px">25.12</b><span class="grow">יוסי לוי</span><span class="grow">דנה כהן</span><span class="s-pill green">פורסם</span></div>
+              <div><b style="width:62px">01.01</b><span class="grow">אבי מזרחי</span><span class="grow">רון שגיא</span><span class="s-pill green">פורסם</span></div>
+              <div><b style="width:62px">08.01</b><span class="grow">מיכל בר</span><span class="grow">יוסי לוי</span><span class="s-pill green">פורסם</span></div>
+              <div><b style="width:62px">15.01</b><span class="grow">נועה דור</span><span class="grow">אבי מזרחי</span><span class="s-pill gray">טיוטה</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -199,12 +245,19 @@
           <li>זיהוי קריאות חוזרות באותו אתר</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>רשת לדוגמה · 12 סניפים</h4>
-          <div class="line"><span>סניף גבעתיים</span><span>3 קריאות החודש</span></div>
-          <div class="line"><span>סניף באר שבע</span><span>1 קריאה החודש</span></div>
-          <div class="line"><span>סניף מודיעין</span><span>2 קריאות החודש</span></div>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך ניהול לקוחות: רשימת לקוחות ראשיים, ולכל לקוח מספר הרשתות או האתרים שלו וכפתור להוספת רשת">
+          <div class="shot-bar"><i></i><i></i><i></i><span>לקוחות</span></div>
+          <div class="shot-body">
+            <div class="s-row"><h5 class="grow">ניהול לקוחות <small>רשתות, אתרים, סניפים ומחשבים</small></h5><span class="s-btn blue" style="background:#1e2a5a">+ לקוח ראשי</span></div>
+            <div class="s-input">חיפוש רשת, אתר, סניף או מחשב...</div>
+            <div class="s-list">
+              <div><span class="grow"><b style="color:#fff">רשת סופר העיר</b><br><span class="muted" style="direction:ltr;display:inline-block">service@example.co.il</span></span><span class="s-pill green">48 רשתות</span><span class="s-btn green">+ רשת</span></div>
+              <div><span class="grow"><b style="color:#fff">קפה הנמל</b><br><span class="muted" style="direction:ltr;display:inline-block">office@example.co.il</span></span><span class="s-pill green">2 אזורים</span><span class="s-btn green">+ אזור</span></div>
+              <div><span class="grow"><b style="color:#fff">אופנה פלוס</b><br><span class="muted" style="direction:ltr;display:inline-block">it@example.co.il</span></span><span class="s-pill green">3 רשתות</span><span class="s-btn green">+ רשת</span></div>
+              <div><span class="grow"><b style="color:#fff">מחסני הדר</b><br><span class="muted" style="direction:ltr;display:inline-block">info@example.co.il</span></span><span class="s-pill gray">1 אתר</span><span class="s-btn ghost">+ אתר</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -221,12 +274,24 @@
           <li>התראה על מלאי נמוך</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>מלאי</h4>
-          <div class="line"><span>מדפסת קבלות</span><b>12</b></div>
-          <div class="line"><span>סורק ברקודים</span><b>3 <span class="chip">מלאי נמוך</span></b></div>
-          <div class="line"><span>מצלמת IP</span><b>24</b></div>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך מצב מלאי: התראות על פריטים מתחת למינימום, חריגות ותקולים, וסיכום פריטים במחסן, אצל טכנאים ואצל לקוחות">
+          <div class="shot-bar"><i></i><i></i><i></i><span>ניהול מלאי</span></div>
+          <div class="shot-body">
+            <h5>מצב מלאי <small>267 תקינים במחסנים ואצל טכנאים · <span style="color:#ff8a8a">21 להזמנה</span></small></h5>
+            <div class="s-list">
+              <div><i class="s-dot" style="--c:#e05252"></i><b style="font-size:16px;width:26px">21</b><span class="grow">מתחת למינימום במחסן</span><span class="s-btn ghost">פתח</span></div>
+              <div><i class="s-dot" style="--c:#e05252"></i><b style="font-size:16px;width:26px">2</b><span class="grow">חריגות מהמחסן</span><span class="s-btn ghost">פתח</span></div>
+              <div><i class="s-dot" style="--c:#e05252"></i><b style="font-size:16px;width:26px">67</b><span class="grow">תקולים: 42 אצל טכנאים, 25 במחסן</span><span class="s-btn ghost">פתח</span></div>
+              <div><i class="s-dot" style="--c:#f2a31b"></i><b style="font-size:16px;width:26px">64</b><span class="grow">ציוד ותיק אצל טכנאים</span><span class="s-btn ghost">פתח</span></div>
+            </div>
+            <div class="s-kpis" style="--cols:4">
+              <div class="s-card"><b>780</b><small>פריטים פעילים</small></div>
+              <div class="s-card"><b>131</b><small>במחסן</small></div>
+              <div class="s-card"><b>203</b><small>אצל טכנאים</small></div>
+              <div class="s-card"><b>446</b><small>אצל לקוחות</small></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -246,13 +311,25 @@
           <li>השוואה בין תקופות</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <svg viewBox="0 0 320 200" style="width:100%;max-width:340px;direction:ltr">
-          <rect width="320" height="200" rx="12" fill="#fff"/>
-          <text x="300" y="28" font-size="14" font-weight="700" text-anchor="end" fill="#020940" font-family="Heebo, Arial">קריאות לפי שבוע</text>
-          <g fill="#1CBEC9"><rect x="30" y="110" width="28" height="60" rx="4"/><rect x="75" y="90" width="28" height="80" rx="4"/><rect x="120" y="100" width="28" height="70" rx="4"/><rect x="165" y="70" width="28" height="100" rx="4"/><rect x="210" y="80" width="28" height="90" rx="4"/><rect x="255" y="55" width="28" height="115" rx="4"/></g>
-          <line x1="20" y1="170" x2="300" y2="170" stroke="#e3e7ef"/>
-        </svg>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך ניתוח פעילות: מדדים לחודש הנוכחי מול התקופה הקודמת, כמו קריאות שנפתחו ונסגרו, עמידה ב-SLA וזמן הגעה ממוצע, וגרף מגמה">
+          <div class="shot-bar"><i></i><i></i><i></i><span>ניתוח פעילות</span></div>
+          <div class="shot-body">
+            <div class="s-tabs"><span>היום</span><span>השבוע</span><span class="on">החודש</span><span>חודש קודם</span><span>הרבעון</span></div>
+            <div class="s-kpis" style="--cols:3">
+              <div class="s-card"><small>נפתחו</small><b>278</b><em>מול 280 · ‎-1%</em></div>
+              <div class="s-card"><small>נסגרו</small><b>256</b><em>מול 268 · ‎-4%</em></div>
+              <div class="s-card"><small>טלפוניות</small><b>19</b><em>מול 20 · ‎-5%</em></div>
+              <div class="s-card"><small>עמידה ב-SLA</small><b>80%</b><em>148 מתוך 185</em></div>
+              <div class="s-card"><small>ממוצע הגעה</small><b>2:28</b><em>שעות</em></div>
+              <div class="s-card"><small>תיקון בביקור ראשון</small><b>90%</b><em>מול 91%</em></div>
+            </div>
+            <div class="s-card">
+              <span class="muted">מגמה: קריאות שנפתחו לפי יום</span>
+              <svg viewBox="0 0 300 70" style="width:100%;height:auto;display:block;margin-top:4px;direction:ltr" aria-hidden="true"><g fill="#3b6cf0"><rect x="8" y="38" width="16" height="30" rx="2"/><rect x="32" y="28" width="16" height="40" rx="2"/><rect x="56" y="44" width="16" height="24" rx="2"/><rect x="80" y="20" width="16" height="48" rx="2"/><rect x="104" y="32" width="16" height="36" rx="2"/><rect x="128" y="14" width="16" height="54" rx="2"/><rect x="152" y="40" width="16" height="28" rx="2"/><rect x="176" y="24" width="16" height="44" rx="2"/><rect x="200" y="30" width="16" height="38" rx="2"/><rect x="224" y="18" width="16" height="50" rx="2"/><rect x="248" y="36" width="16" height="32" rx="2"/><rect x="272" y="26" width="16" height="42" rx="2"/></g><line x1="0" y1="10" x2="300" y2="10" stroke="#5a6076" stroke-dasharray="4 4"/></svg>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -268,13 +345,22 @@
           <li>ייצוא ל-Excel ושליחה במייל</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>הספק שבועי</h4>
-          <div class="line"><span>קריאות לשעת עבודה</span><b>1.4</b></div>
-          <div class="line"><span>זמן תגובה ממוצע</span><b>38 דק׳</b></div>
-          <div class="line"><span>תיקון בביקור ראשון</span><b>87%</b></div>
-          <div class="line"><span>קריאות חוזרות</span><b>4%</b></div>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך הדוחות: בחירת סוג דוח, סיכום קריאות וזמן SLA ממוצע, גרף פילוח לפי סטטוס וכפתור ייצוא ל-Excel">
+          <div class="shot-bar"><i></i><i></i><i></i><span>דוחות</span></div>
+          <div class="shot-body">
+            <div class="s-tabs"><span class="on">דוח קריאות (מפולח)</span><span>דוח לפי טכנאי</span><span>קריאות בתשלום</span><span>נסגרו טלפונית</span></div>
+            <div class="s-row"><span class="s-btn blue grow" style="text-align:center">החל סינון</span><span class="s-btn green">ייצוא ל-Excel</span></div>
+            <div class="s-kpis" style="--cols:3">
+              <div class="s-card"><small>סה"כ קריאות</small><b>326</b></div>
+              <div class="s-card"><small>סגורות</small><b>323</b><em>99% מהסה"כ</em></div>
+              <div class="s-card"><small>זמן תגובה ממוצע</small><b>2.1</b><em>שעות (SLA)</em></div>
+            </div>
+            <div class="s-card s-row" style="gap:14px">
+              <svg viewBox="0 0 42 42" width="74" height="74" style="flex:none" aria-hidden="true"><circle cx="21" cy="21" r="15.9" fill="none" stroke="#2c303c" stroke-width="6"/><circle cx="21" cy="21" r="15.9" fill="none" stroke="#f2a31b" stroke-width="6" stroke-dasharray="96 4" transform="rotate(-90 21 21)"/></svg>
+              <div style="display:grid;gap:4px" class="muted"><b style="color:#fff;font-size:12px">פילוח לפי סטטוס</b><span class="s-row" style="gap:5px"><i class="s-dot" style="--c:#f2a31b"></i>סגור · 323</span><span class="s-row" style="gap:5px"><i class="s-dot" style="--c:#6a7cf0"></i>פתוח · 2</span><span class="s-row" style="gap:5px"><i class="s-dot" style="--c:#e05252"></i>בטיפול · 1</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -291,13 +377,26 @@
           <li>רישום הוצאות ודוח חיוב חודשי ללקוח</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>חיוב נובמבר · רשת לדוגמה</h4>
-          <div class="line"><span>תמיכה מרחוק · 6 שעות</span><span>₪1,320</span></div>
-          <div class="line"><span>טכנאי באתר · 4 שעות</span><span>₪1,200</span></div>
-          <div class="line"><span>תוספת מרחק</span><span>₪100</span></div>
-          <div class="line"><b>סה"כ לפני מע"מ</b><b>₪2,620</b></div>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך חיוב חודשי: בחירת לקוח וחודש, סיכום סכומי הקריאות וההתקנות לפני מע&quot;מ, וטבלת חיוב עם עלות, מרחק ושעה נוספת לכל קריאה, עם הורדה לאקסל">
+          <div class="shot-bar"><i></i><i></i><i></i><span>חיובים והוצאות</span></div>
+          <div class="shot-body">
+            <div class="s-row"><h5 class="grow">חיוב חודשי <small>קריאות סגורות לפי המחירון של הלקוח</small></h5></div>
+            <div class="s-row" style="flex-wrap:wrap"><span class="s-input" style="color:#fff">רשת סופר העיר ▾</span><span class="s-input" style="color:#fff">נובמבר 2026 ▾</span><span class="grow"></span><span class="s-btn ghost">מחירונים</span><span class="s-btn blue">הורדה לאקסל</span></div>
+            <div class="s-kpis" style="--cols:4">
+              <div class="s-card"><small>קריאות</small><b>₪63,830</b></div>
+              <div class="s-card"><small>התקנות</small><b>₪6,150</b></div>
+              <div class="s-card"><small>סה"כ לפני מע"מ</small><b>₪69,980</b></div>
+              <div class="s-card"><small>קריאות בחיוב</small><b>273</b></div>
+            </div>
+            <div class="s-list">
+              <div class="hd"><span style="width:40px">קריאה</span><span class="grow">סניף · נושא</span><span style="width:34px">עלות</span><span style="width:34px">מרחק</span><span style="width:36px">סה"כ</span></div>
+              <div><b style="width:40px;color:#8fb4ff">9945</b><span class="grow">סופר העיר · תקלת טאבלט</span><span style="width:34px">200</span><span style="width:34px">50</span><b style="width:36px">250</b></div>
+              <div><b style="width:40px;color:#8fb4ff">9949</b><span class="grow">קפה הנמל · קופה לא עולה</span><span style="width:34px">200</span><span style="width:34px"></span><b style="width:36px">200</b></div>
+              <div><b style="width:40px;color:#8fb4ff">9952</b><span class="grow">אופנה פלוס · תקלה בטעינה</span><span style="width:34px">200</span><span style="width:34px">50</span><b style="width:36px">250</b></div>
+              <div><b style="width:40px;color:#8fb4ff">9964</b><span class="grow">מחסני הדר · אין תקשורת</span><span style="width:34px">200</span><span style="width:34px">50</span><b style="width:36px">350</b></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -317,12 +416,20 @@
           <li>תבניות הודעות SMS ומייל</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel">
-          <h4>משתמשים</h4>
-          <div class="line"><span>דנה · מוקד</span><span class="chip">מנהלת</span></div>
-          <div class="line"><span>יוסי · שטח</span><span class="chip">טכנאי</span></div>
-          <div class="line"><span>מיכל · כספים</span><span class="chip">חיובים בלבד</span></div>
+      <div class="tool-visual">
+        <div class="shot" role="img" aria-label="מסך משתמשים: לשוניות טכנאים, אופרייטורים ומנהלים, ולכל טכנאי פרטי קשר, גרסת האפליקציה שלו וסטטוס פעיל או לא פעיל">
+          <div class="shot-bar"><i></i><i></i><i></i><span>משתמשים</span></div>
+          <div class="shot-body">
+            <div class="s-row"><h5 class="grow">משתמשים <small>6 טכנאים · 1 לא פעיל</small></h5><span class="s-btn blue">+ הוסף טכנאי</span></div>
+            <div class="s-row" style="flex-wrap:wrap"><div class="s-tabs"><span class="on">טכנאים 6</span><span>אופרייטורים</span><span>מנהלים</span></div><div class="s-input grow">חיפוש לפי שם, מייל או טלפון</div></div>
+            <div class="s-list">
+              <div class="hd"><span class="grow">טכנאי</span><span style="width:70px">אפליקציה</span><span style="width:52px">סטטוס</span></div>
+              <div><span class="av cyan"><svg><use href="#i-avatar"/></svg></span><span class="grow"><b style="color:#fff">יוסי לוי</b><br><span class="muted" style="direction:ltr;display:inline-block">yossi@example.co.il</span></span><span style="width:70px" class="muted"><b style="color:#fff">גרסה 1.1.0</b><br>נראה 12:30</span><span class="s-pill green" style="width:52px;text-align:center">פעיל</span></div>
+              <div><span class="av" style="--av:#6b4bd1"><svg><use href="#i-avatar"/></svg></span><span class="grow"><b style="color:#fff">רון שגיא</b><br><span class="muted" style="direction:ltr;display:inline-block">ron@example.co.il</span></span><span style="width:70px" class="muted"><b style="color:#fff">גרסה 1.2.0</b><br><span style="color:#f5c542">נראה 20.10</span></span><span class="s-pill gray" style="width:52px;text-align:center">לא פעיל</span></div>
+              <div><span class="av orange"><svg><use href="#i-avatar"/></svg></span><span class="grow"><b style="color:#fff">אבי מזרחי</b><br><span class="muted" style="direction:ltr;display:inline-block">avi@example.co.il</span></span><span style="width:70px" class="muted"><b style="color:#fff">גרסה 1.1.0</b><br>נראה 13:57</span><span class="s-pill green" style="width:52px;text-align:center">פעיל</span></div>
+              <div><span class="av pink"><svg><use href="#i-avatar"/></svg></span><span class="grow"><b style="color:#fff">מיכל בר</b><br><span class="muted" style="direction:ltr;display:inline-block">michal@example.co.il</span></span><span style="width:70px" class="muted"><b style="color:#fff">גרסה 1.5.0</b><br>נראה 17:54</span><span class="s-pill green" style="width:52px;text-align:center">פעיל</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -339,14 +446,15 @@
           <li>חתימת לקוח ורישום זמן הגעה ויציאה</li>
         </ul>
       </div>
-      <div class="tool-visual" aria-hidden="true">
-        <div class="panel" style="max-width:240px">
-          <h4>קריאה #10630</h4>
-          <div class="line"><span>הגעה</span><span>09:12</span></div>
-          <div class="line"><span>יציאה</span><span>10:05</span></div>
-          <div class="line"><span>חלקים</span><span>מדפסת ×1</span></div>
-          <p style="margin:10px 0 6px;font-size:13px">חתימת לקוח</p>
-          <div style="height:50px;border:1px dashed var(--line);border-radius:6px"></div>
+      <div class="tool-visual">
+        <div class="shot s-phone" role="img" aria-label="מסך מצב טכנאי בנייד: פרטי הקריאה, כפתורי עדכון סטטוס, שעות הגעה ויציאה וחתימת לקוח">
+          <div class="shot-body">
+            <div class="s-row"><h5 class="grow">קריאה #10630</h5><span class="s-pill purple">בטיפול</span></div>
+            <span class="muted">מחסני הדר · מדפסת קבלות תקולה</span>
+            <div class="s-row" style="gap:4px"><span class="s-btn ghost grow" style="text-align:center">בדרך</span><span class="s-btn blue grow" style="text-align:center">בטיפול</span><span class="s-btn ghost grow" style="text-align:center">הושלם</span></div>
+            <div class="s-list"><div><span class="grow">הגעה</span><b>09:12</b></div><div><span class="grow">יציאה</span><b>10:05</b></div><div><span class="grow">חלקים</span><b>מדפסת ×1</b></div></div>
+            <div class="s-sign">חתימת לקוח</div>
+          </div>
         </div>
       </div>
     </section>

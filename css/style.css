@@ -1,5 +1,5 @@
 /* AIO — מערכת ניהול קריאות שירות
-   שפת עיצוב: כחול כהה #020940 + טורקיז #1CBEC9 (מבוסס appc.co.il) */
+   שפת עיצוב: כחול כהה #020940 + טורקיז #1CBEC9 */
 :root {
   --navy: #020940;
   --navy-2: #0a1660;
@@ -264,6 +264,73 @@ ul.checks { list-style: none; padding: 0; margin: 18px 0 0; }
 .tool-visual {
   background: linear-gradient(145deg, var(--navy), var(--navy-3)); border-radius: 16px; padding: 30px;
   min-height: 280px; display: grid; place-items: center; color: #fff;
+}
+.tool-visual { padding: 22px; }
+.quote-role { display: block; color: rgba(255, 255, 255, .75); font-size: 15px; margin-top: 2px; }
+.shots-note { font-size: 14px; color: var(--muted); margin-top: 8px; }
+
+/* תמונות מסך מוקטנות של הכלים (נבנו מחדש, עם שמות ונתונים לדוגמה) */
+.shot {
+  --s-bg: #121419; --s-panel: #1b1e26; --s-line: #2c303c; --s-muted: #9aa0b4;
+  width: 100%; background: var(--s-bg); color: #e9ebf3; border: 1px solid #333848; border-radius: 12px; overflow: hidden;
+  font-size: 12px; line-height: 1.35; box-shadow: 0 24px 50px rgba(0, 0, 0, .45); text-align: start;
+}
+.shot-bar { display: flex; align-items: center; gap: 5px; padding: 7px 12px; background: #0c0d12; border-bottom: 1px solid var(--s-line); }
+.shot-bar i { width: 8px; height: 8px; border-radius: 50%; background: #3a3f52; }
+.shot-bar span { margin-inline-start: 8px; color: var(--s-muted); font-size: 11px; }
+.shot-body { padding: 14px; display: grid; gap: 10px; }
+.shot h5 { font-size: 15px; color: #fff; margin: 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.shot h5 small { font-size: 11px; font-weight: 400; color: var(--s-muted); }
+.shot .muted { color: var(--s-muted); font-size: 11px; }
+.s-row { display: flex; align-items: center; gap: 8px; }
+.s-row > .grow { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.s-card { background: var(--s-panel); border: 1px solid var(--s-line); border-radius: 9px; padding: 8px 10px; }
+.s-list { background: var(--s-panel); border: 1px solid var(--s-line); border-radius: 10px; overflow: hidden; }
+.s-list > div { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-top: 1px solid var(--s-line); }
+.s-list > div:first-child { border-top: 0; }
+.s-list .hd { background: #171a22; color: var(--s-muted); font-size: 11px; }
+.s-kpis { display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 6px; }
+.s-kpis .s-card small { display: block; color: var(--s-muted); font-size: 10.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.s-kpis .s-card b { display: block; font-size: 18px; color: #fff; }
+.s-kpis .s-card em { display: block; font-style: normal; font-size: 10px; color: var(--s-muted); }
+.s-pill { display: inline-block; border-radius: 999px; padding: 2px 9px; font-size: 10.5px; font-weight: 700; white-space: nowrap; }
+.s-pill.green { background: #0f6e47; color: #fff; } .s-pill.purple { background: #5b2bc4; color: #fff; } .s-pill.gray { background: #2a2e3a; color: #d6d9e4; }
+.s-pill.orange { background: #6b3a0c; color: #ffcf9a; } .s-pill.blue { background: #1e3a8a; color: #dbe4ff; }
+.s-btn { display: inline-block; border-radius: 7px; padding: 5px 11px; font-weight: 700; font-size: 11px; white-space: nowrap; }
+.s-btn.blue { background: #2f6bff; color: #fff; } .s-btn.green { background: #10804f; color: #fff; } .s-btn.ghost { border: 1px solid #454a5c; color: #e3e6ef; }
+.s-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+.s-tabs span { border: 1px solid var(--s-line); border-radius: 7px; padding: 3px 9px; color: #cfd3e3; font-size: 11px; }
+.s-tabs span.on { background: #e9ebf3; color: #121419; font-weight: 700; }
+.s-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; background: var(--c, #9aa0b4); }
+.shot .av { width: 24px; height: 24px; } .shot .av svg { width: 17px; height: 17px; }
+.s-input { background: #0f1116; border: 1px solid #3a3f50; border-radius: 7px; padding: 6px 10px; color: var(--s-muted); }
+/* לוח שנה */
+.s-cal { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+.s-cal .day { background: var(--s-panel); border: 1px solid var(--s-line); border-radius: 8px; padding: 5px; min-height: 120px; display: grid; align-content: start; gap: 4px; }
+.s-cal .day > small { color: var(--s-muted); font-size: 10px; }
+.s-cal .day.today { border-color: #8fb4ff; }
+.s-ev { background: #0d0f14; border-inline-start: 3px solid var(--c, #7c4dff); border-radius: 5px; padding: 3px 5px; font-size: 10.5px; }
+.s-ev b { display: block; color: #fff; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.s-ev span { color: var(--s-muted); font-size: 10px; }
+.s-holiday { background: #ece6ff; color: #3b2a85; border-radius: 5px; padding: 2px 5px; font-size: 10px; font-weight: 700; }
+/* מפה */
+.s-map { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 8px; }
+.s-map svg { width: 100%; height: auto; display: block; border-radius: 8px; direction: ltr; }
+.s-tech { background: #3b1d8f; border: 1px solid #6d45e0; border-radius: 9px; padding: 8px 10px; display: grid; gap: 3px; }
+.s-tech b { color: #fff; font-size: 13px; }
+.s-tech .muted { color: #cbbef7; }
+/* טלפון (מצב טכנאי / פורטל) */
+.s-phone { max-width: 230px; margin: 0 auto; border-radius: 22px; border: 6px solid #2a2e3a; }
+.s-phone .shot-body { padding: 12px; }
+.s-steps { display: flex; gap: 4px; } .s-steps i { flex: 1; height: 5px; border-radius: 3px; background: #2c303c; } .s-steps i.on { background: #1CBEC9; }
+.s-sign { height: 46px; border: 1px dashed #4a5064; border-radius: 7px; display: grid; place-items: center; color: var(--s-muted); font-size: 10.5px; }
+@media (max-width: 480px) {
+  .tool-visual { padding: 12px; }
+  .s-cal { grid-template-columns: repeat(3, minmax(0, 1fr)); } .s-cal .day:nth-child(4) { display: none; }
+  .s-map { grid-template-columns: minmax(0, 1fr); }
+  .s-kpis { --cols: 2 !important; }
+  .shot-body { padding: 10px; font-size: 11px; }
+  .s-list > div { gap: 6px; padding: 7px 8px; }
 }
 .tool-visual .panel { background: #fff; color: var(--text); border-radius: 10px; padding: 18px; width: 100%; font-size: 14px; box-shadow: 0 20px 40px rgba(0, 0, 0, .3); }
 .panel h4 { color: var(--navy); margin-bottom: 10px; }
