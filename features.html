@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">דלג לתוכן הראשי</a>
@@ -105,7 +105,7 @@
         <p>מסך המרכז של המערכת. בראש המסך מדדים בזמן אמת, ומתחתם רשימת הקריאות עם לקוח, סניף, תקלה, סטטוס וטכנאי. משייכים טכנאי ישירות מהרשימה.</p>
         <ul class="checks">
           <li>מדדים חיים: סה"כ קריאות, פתוחות, מצוות, בטיפול, מתוזמנות להיום, מושהות והושלמו היום</li>
-          <li>סטטוסים לכל שלב: פתוח, מצוות, בטיפול, בדוק ומושהה</li>
+          <li>סטטוסים לכל שלב: פתוח, מצוות, בדרך, בטיפול ומושהה</li>
           <li>סוגי קריאה: תקלה או התקנה, עם קריאות מתוזמנות לשעת ביצוע</li>
           <li>חיפוש לפי רשת, אתר, סניף או מחשב, וסינון לפי לקוח, טכנאי ותחום (מחשוב או קופות)</li>
           <li>שעון לכל קריאה שמראה כמה זמן היא פתוחה</li>
@@ -127,7 +127,7 @@
               <div><b style="width:44px;color:#8fb4ff">10634</b><span class="grow">סופר העיר · קופה לא עולה</span><span class="st open" style="width:52px">פתוח</span><span style="width:24px"></span></div>
               <div><b style="width:44px;color:#8fb4ff">10633</b><span class="grow">אופנה פלוס · מדפסת קבלות</span><span class="st team" style="width:52px">מצוות</span><span class="av green"><svg><use href="#i-avatar"/></svg></span></div>
               <div><b style="width:44px;color:#8fb4ff">10632</b><span class="grow">קפה הנמל · סורק ברקודים</span><span class="st prog" style="width:52px">בטיפול</span><span class="av cyan"><svg><use href="#i-avatar"/></svg></span></div>
-              <div><b style="width:44px;color:#8fb4ff">10563</b><span class="grow">בית העסק · התקנה 09:00</span><span class="st chk" style="width:52px">בדוק</span><span class="av orange"><svg><use href="#i-avatar"/></svg></span></div>
+              <div><b style="width:44px;color:#8fb4ff">10563</b><span class="grow">בית העסק · התקנה 09:00</span><span class="st chk" style="width:52px">בדרך</span><span class="av orange"><svg><use href="#i-avatar"/></svg></span></div>
             </div>
           </div>
         </div>
@@ -298,7 +298,7 @@
     <section class="tool" id="tech-mode" aria-labelledby="tech-title">
       <div>
         <span class="eyebrow">מצב טכנאי</span>
-        <h3 id="tech-title">ממשק פשוט לטכנאי בשטח</h3>
+        <h3 id="tech-title">ממשק לטכנאי בשטח</h3>
         <p>במצב טכנאי המערכת מציגה רק את מה שהטכנאי צריך: הקריאות שלו להיום, ניווט, עדכון סטטוס, תיעוד הטיפול וחתימת לקוח. השעות נרשמות אוטומטית לחיוב.</p>
         <ul class="checks">
           <li>הקריאות שלי להיום</li>
@@ -358,7 +358,7 @@
   <p class="copy">AIO מופעלת על ידי אפליקציה פתרונות מחושבים, ח.פ. 514872308 · הכשרת הישוב 34, ראשון לציון · 03-9417175 · office@appc.co.il<br>© 2026 כל הזכויות שמורות.</p>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=3"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

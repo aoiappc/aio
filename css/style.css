@@ -266,6 +266,8 @@ ul.checks { list-style: none; padding: 0; margin: 18px 0 0; }
   min-height: 280px; display: grid; place-items: center; color: #fff;
 }
 .tool-visual { padding: 22px; }
+/* צילומי מסך: מסגרת קטנה יותר, הגדלה בלחיצה */
+.tool-visual:has(.tool-shot) { width: min(100%, 420px); justify-self: center; min-height: 0; padding: 14px; }
 .quote-role { display: block; color: rgba(255, 255, 255, .75); font-size: 15px; margin-top: 2px; }
 .shots-note { font-size: 14px; color: var(--muted); margin-top: 8px; }
 
