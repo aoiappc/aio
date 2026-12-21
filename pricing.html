@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חבילות ומחירים | AIO</title>
+<meta name="claude:search" content="אתר שיווק ומכירה בעברית למערכת AIO לניהול קריאות שירות, טכנאים, לקוחות וחיובים. המבקר קורא על כלי המערכת, משווה חבילות, רוכש מנוי, נרשם לשבוע ניסיון חינם או משאיר פרטים בחלונית צור קשר. עיצוב כחול כהה וטורקיז עם תפריט נגישות. דף נחיתה למוצר SaaS בסגנון מערכת הלפדסק ושירות שטח.">
+<meta name="description" content="חבילות AIO: בסיסי, מקצועי ועסקי. חיוב חודשי או שנתי בהנחה של 20%. שבוע ניסיון חינם.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן הראשי</a>
+
+<header class="site-header">
+  <nav class="nav container" aria-label="ניווט ראשי">
+    <a class="brand" href="index.html" aria-label="AIO, לדף הבית">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1CBEC9"/><path d="M14 34l10-20 10 20M18 27h12" stroke="#020940" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><strong>AIO</strong><small>All In One</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="פתיחת תפריט">☰</button>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="index.html">ראשי</a></li>
+      <li><a href="features.html">הכלים במערכת</a></li>
+      <li><a href="pricing.html" class="active" aria-current="page">חבילות ומחירים</a></li>
+      <li><a href="index.html#faq">שאלות נפוצות</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button type="button" class="btn btn-outline" data-open="contact-modal" aria-haspopup="dialog">צור קשר</button>
+      <button type="button" class="btn btn-primary" data-open="trial-modal" aria-haspopup="dialog">התנסות חינם לשבוע</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <h1 id="page-title">חבילות ומחירים</h1>
+      <p>מחיר שקוף, בלי דמי הקמה. אפשר להתחיל בשבוע ניסיון חינם ולבחור חבילה אחר כך.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="plans-title">
+    <div class="container">
+      <h2 id="plans-title" class="sr-only">בחירת חבילה</h2>
+      <div class="billing-toggle">
+        <span id="lbl-month">חיוב חודשי</span>
+        <button type="button" class="switch" id="billing-switch" role="switch" aria-checked="false" aria-label="חיוב שנתי בהנחה של 20%"></button>
+        <span id="lbl-year">חיוב שנתי</span> <span class="save">חיסכון של 20%</span>
+      </div>
+
+      <div class="plans">
+        <article class="plan" aria-labelledby="p-basic">
+          <h3 id="p-basic">בסיסי</h3>
+          <p class="desc">לעסק קטן שרוצה להפסיק לנהל קריאות בוואטסאפ.</p>
+          <p class="price">₪<span data-month="249" data-year="199">249</span> <small>לחודש</small></p>
+          <p class="price-note" data-billing-note>לחודש, בחיוב חודשי. לא כולל מע"מ</p>
+          <ul class="checks">
+            <li>עד 3 משתמשים</li>
+            <li>פורטל פתיחת קריאות + אימות SMS</li>
+            <li>קריאות שירות, לוח שנה ולקוחות</li>
+            <li>מצב טכנאי לעבודה בשטח</li>
+            <li>200 הודעות SMS בחודש</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" data-plan="basic" href="checkout.html?plan=basic">רכישת חבילת בסיסי</a>
+        </article>
+
+        <article class="plan featured" aria-labelledby="p-pro">
+          <span class="badge">הכי פופולרי</span>
+          <h3 id="p-pro">מקצועי</h3>
+          <p class="desc">לחברת שירות עם צוות טכנאים בשטח.</p>
+          <p class="price">₪<span data-month="449" data-year="359">449</span> <small>לחודש</small></p>
+          <p class="price-note" data-billing-note>לחודש, בחיוב חודשי. לא כולל מע"מ</p>
+          <ul class="checks">
+            <li>עד 10 משתמשים</li>
+            <li>כל מה שבחבילה הבסיסית</li>
+            <li>מפה ומסלולים ותורנויות</li>
+            <li>ניהול מלאי</li>
+            <li>דוחות, חיובים והוצאות</li>
+            <li>1,000 הודעות SMS בחודש</li>
+          </ul>
+          <a class="btn btn-primary btn-block" data-plan="pro" href="checkout.html?plan=pro">רכישת חבילת מקצועי</a>
+        </article>
+
+        <article class="plan" aria-labelledby="p-business">
+          <h3 id="p-business">עסקי</h3>
+          <p class="desc">לארגון עם כמה צוותים שרוצה לנתח את הפעילות.</p>
+          <p class="price">₪<span data-month="799" data-year="639">799</span> <small>לחודש</small></p>
+          <p class="price-note" data-billing-note>לחודש, בחיוב חודשי. לא כולל מע"מ</p>
+          <ul class="checks">
+            <li>עד 25 משתמשים</li>
+            <li>כל מה שבחבילה המקצועית</li>
+            <li>ניתוח פעילות ומגמות</li>
+            <li>חיבור למערכת הנהלת חשבונות ו-API</li>
+            <li>הסבת נתונים והדרכה לצוות</li>
+            <li>3,000 הודעות SMS בחודש</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" data-plan="business" href="checkout.html?plan=business">רכישת חבילת עסקי</a>
+        </article>
+      </div>
+
+      <p style="text-align:center;margin-top:30px">לא בטוחים איזו חבילה מתאימה?
+        <button type="button" class="btn btn-outline" data-open="trial-modal" aria-haspopup="dialog" style="margin-inline:8px;color:var(--turq-dark);border-color:var(--turq-dark)">נסו שבוע חינם</button>
+        או <button type="button" class="btn btn-ghost" data-open="contact-modal" aria-haspopup="dialog">דברו איתנו</button></p>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head"><h2 id="compare-title">השוואה בין החבילות</h2></div>
+      <div style="overflow-x:auto">
+      <table class="compare">
+        <caption class="sr-only">מה כלול בכל חבילה</caption>
+        <thead><tr><th scope="col">כלי</th><th scope="col">בסיסי</th><th scope="col">מקצועי</th><th scope="col">עסקי</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">פורטל פתיחת קריאות + אימות SMS</th><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">קריאות שירות</th><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">לוח שנה</th><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">לקוחות</th><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">מצב טכנאי</th><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">משתמשים והגדרות</th><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">מפה ומסלולים</th><td class="no">—<span class="sr-only">לא כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">תורנויות</th><td class="no">—<span class="sr-only">לא כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">ניהול מלאי</th><td class="no">—<span class="sr-only">לא כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">דוחות</th><td class="no">—<span class="sr-only">לא כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">חיובים והוצאות</th><td class="no">—<span class="sr-only">לא כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">ניתוח פעילות</th><td class="no">—<span class="sr-only">לא כלול</span></td><td class="no">—<span class="sr-only">לא כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">API וחיבור להנהלת חשבונות</th><td class="no">—<span class="sr-only">לא כלול</span></td><td class="no">—<span class="sr-only">לא כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">הסבת נתונים והדרכה</th><td class="no">—<span class="sr-only">לא כלול</span></td><td class="no">—<span class="sr-only">לא כלול</span></td><td class="yes">✓<span class="sr-only">כלול</span></td></tr>
+          <tr><th scope="row">משתמשים</th><td>3</td><td>10</td><td>25</td></tr>
+          <tr><th scope="row">הודעות SMS בחודש</th><td>200</td><td>1,000</td><td>3,000</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head"><h2 id="faq-title">שאלות על תשלום</h2></div>
+      <div class="faq">
+        <details><summary>איך משלמים?</summary><p>בכרטיס אשראי בדף רכישה מאובטח. בחבילה העסקית אפשר גם לשלם בהעברה בנקאית לפי חשבונית.</p></details>
+        <details><summary>מה קורה אם עוברים את מכסת המשתמשים או ה-SMS?</summary><p>אפשר לשדרג חבילה בכל רגע, או לרכוש משתמשים וחבילות SMS נוספים.</p></details>
+        <details><summary>האם אפשר לעבור בין חבילות?</summary><p>כן. שדרוג נכנס לתוקף מיד, והחיוב מחושב באופן יחסי לחלק החודש שנותר.</p></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>AIO</h4>
+      <p>All In One. מערכת לניהול קריאות שירות, טכנאים, חוזים וחיובים לחברות שירות ותמיכה.</p>
+    </div>
+    <div>
+      <h4>המערכת</h4>
+      <ul><li><a href="features.html">הכלים במערכת</a></li><li><a href="pricing.html">חבילות ומחירים</a></li><li><a href="checkout.html">רכישה</a></li></ul>
+    </div>
+    <div>
+      <h4>מידע</h4>
+      <ul><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="terms.html">תנאי שימוש</a></li></ul>
+    </div>
+    <div>
+      <h4>יצירת קשר</h4>
+      <ul>
+        <li><a href="tel:03-9417175">טלפון: 03-9417175</a></li>
+        <li><a href="mailto:office@appc.co.il">office@appc.co.il</a></li>
+        <li><button type="button" class="btn btn-outline" data-open="contact-modal" aria-haspopup="dialog" style="margin-top:6px">השאירו פרטים</button></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© 2026 AIO. כל הזכויות שמורות.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

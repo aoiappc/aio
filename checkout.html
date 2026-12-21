@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>רכישה | AIO</title>
+<meta name="claude:search" content="אתר שיווק ומכירה בעברית למערכת AIO לניהול קריאות שירות, טכנאים, לקוחות וחיובים. המבקר קורא על כלי המערכת, משווה חבילות, רוכש מנוי, נרשם לשבוע ניסיון חינם או משאיר פרטים בחלונית צור קשר. עיצוב כחול כהה וטורקיז עם תפריט נגישות. דף נחיתה למוצר SaaS בסגנון מערכת הלפדסק ושירות שטח.">
+<meta name="description" content="רכישת מנוי למערכת AIO לניהול קריאות שירות.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן הראשי</a>
+
+<header class="site-header">
+  <nav class="nav container" aria-label="ניווט ראשי">
+    <a class="brand" href="index.html" aria-label="AIO, לדף הבית">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1CBEC9"/><path d="M14 34l10-20 10 20M18 27h12" stroke="#020940" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><strong>AIO</strong><small>All In One</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="פתיחת תפריט">☰</button>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="index.html">ראשי</a></li>
+      <li><a href="features.html">הכלים במערכת</a></li>
+      <li><a href="pricing.html">חבילות ומחירים</a></li>
+      <li><a href="index.html#faq">שאלות נפוצות</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button type="button" class="btn btn-outline" data-open="contact-modal" aria-haspopup="dialog">צור קשר</button>
+      <button type="button" class="btn btn-primary" data-open="trial-modal" aria-haspopup="dialog">התנסות חינם לשבוע</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="page-hero" aria-labelledby="page-title" style="padding:50px 0">
+    <div class="container">
+      <h1 id="page-title">רכישת מנוי AIO</h1>
+      <p>שלושה צעדים: בוחרים חבילה, ממלאים פרטים ועוברים לתשלום מאובטח.</p>
+    </div>
+  </section>
+
+  <section class="section alt" aria-label="טופס רכישה">
+    <div class="container checkout">
+      <div class="box">
+        <form id="checkout-form" novalidate data-store="aio-orders">
+          <fieldset style="border:0;padding:0;margin:0">
+            <legend><h2 style="font-size:24px">1. בחירת חבילה</h2></legend>
+            <div class="plan-pick">
+              <label><input type="radio" name="plan" value="basic"><b>בסיסי</b>עד 3 משתמשים</label>
+              <label><input type="radio" name="plan" value="pro" checked><b>מקצועי</b>עד 10 משתמשים</label>
+              <label><input type="radio" name="plan" value="business"><b>עסקי</b>עד 25 משתמשים</label>
+            </div>
+            <div class="field">
+              <label for="co-billing">מחזור חיוב</label>
+              <select id="co-billing" name="billing"><option value="month">חודשי, ביטול בכל רגע</option><option value="year">שנתי, חיסכון של 20%</option></select>
+            </div>
+          </fieldset>
+
+          <h2 style="font-size:24px;margin-top:24px">2. פרטי העסק</h2>
+          <div class="form-row">
+            <div class="field"><label for="co-company">שם העסק <span aria-hidden="true">*</span></label><input id="co-company" name="company" autocomplete="organization" required aria-required="true" aria-describedby="co-company-err"><div class="err" id="co-company-err">נא למלא את שם העסק</div></div>
+            <div class="field"><label for="co-id">ח.פ. או עוסק מורשה <span aria-hidden="true">*</span></label><input id="co-id" name="companyId" inputmode="numeric" pattern="[0-9]{9}" required aria-required="true" aria-describedby="co-id-err"><div class="err" id="co-id-err">נא להזין 9 ספרות</div></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="co-name">איש קשר <span aria-hidden="true">*</span></label><input id="co-name" name="name" autocomplete="name" required aria-required="true" aria-describedby="co-name-err"><div class="err" id="co-name-err">נא למלא שם איש קשר</div></div>
+            <div class="field"><label for="co-phone">טלפון <span aria-hidden="true">*</span></label><input id="co-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" pattern="0[0-9\-]{8,11}" required aria-required="true" aria-describedby="co-phone-err"><div class="err" id="co-phone-err">נא להזין מספר טלפון תקין</div></div>
+          </div>
+          <div class="field"><label for="co-email">דוא"ל לחשבוניות <span aria-hidden="true">*</span></label><input id="co-email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="co-email-err"><div class="err" id="co-email-err">נא להזין כתובת דוא"ל תקינה</div></div>
+
+          <h2 style="font-size:24px;margin-top:24px">3. תשלום</h2>
+          <p class="notice" role="note">התשלום יתבצע בדף מאובטח של חברת הסליקה (למשל Cardcom, Tranzila או Meshulam). פרטי האשראי לא נשמרים באתר AIO. <b>בגרסת הפרויקט הזו החיבור לסליקה הוא הדמיה.</b></p>
+          <div class="check"><input type="checkbox" id="co-terms" name="terms" required aria-required="true" aria-describedby="co-terms-err"><label for="co-terms">קראתי ואני מסכים/ה ל<a href="terms.html">תנאי השימוש</a> ול<a href="privacy.html">מדיניות הפרטיות</a></label></div>
+          <div class="field" style="margin-top:-10px"><div class="err" id="co-terms-err">יש לאשר את תנאי השימוש</div></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">המשך לתשלום מאובטח</button>
+          <p class="secure"><svg aria-hidden="true" width="20" height="20"><use href="#i-lock"/></svg> חיבור מוצפן · ביטול מנוי חודשי בכל רגע</p>
+        </form>
+        <div class="form-success" role="status" tabindex="-1">
+          <div class="big" aria-hidden="true">✓</div>
+          <h3>ההזמנה נקלטה</h3>
+          <p>בגרסה החיה, בשלב הזה הלקוח מועבר לדף התשלום של חברת הסליקה. אחרי התשלום נשלחים אליו פרטי הכניסה למערכת וחשבונית מס.</p>
+          <a class="btn btn-ghost" href="index.html">חזרה לדף הבית</a>
+        </div>
+      </div>
+
+      <aside class="box summary" aria-labelledby="sum-title" aria-live="polite">
+        <h2 id="sum-title" style="font-size:22px">סיכום הזמנה</h2>
+        <div class="line"><span id="s-plan">חבילת מקצועי</span></div>
+        <div class="line"><span>סכום לפני מע"מ</span><span id="s-sub"></span></div>
+        <div class="line"><span>מע"מ 18%</span><span id="s-vat"></span></div>
+        <div class="line total"><span>סה"כ לתשלום</span><span id="s-total"></span></div>
+        <p id="s-save" class="save" hidden>חסכתם <span id="s-save-amt"></span> בשנה לעומת חיוב חודשי</p>
+        <p style="color:var(--muted);font-size:14px;margin-top:14px">רוצים לנסות לפני שמשלמים?</p>
+        <button type="button" class="btn btn-outline btn-block" data-open="trial-modal" aria-haspopup="dialog" style="color:var(--turq-dark);border-color:var(--turq-dark)">שבוע ניסיון חינם</button>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>AIO</h4>
+      <p>All In One. מערכת לניהול קריאות שירות, טכנאים, חוזים וחיובים לחברות שירות ותמיכה.</p>
+    </div>
+    <div>
+      <h4>המערכת</h4>
+      <ul><li><a href="features.html">הכלים במערכת</a></li><li><a href="pricing.html">חבילות ומחירים</a></li><li><a href="checkout.html">רכישה</a></li></ul>
+    </div>
+    <div>
+      <h4>מידע</h4>
+      <ul><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="terms.html">תנאי שימוש</a></li></ul>
+    </div>
+    <div>
+      <h4>יצירת קשר</h4>
+      <ul>
+        <li><a href="tel:03-9417175">טלפון: 03-9417175</a></li>
+        <li><a href="mailto:office@appc.co.il">office@appc.co.il</a></li>
+        <li><button type="button" class="btn btn-outline" data-open="contact-modal" aria-haspopup="dialog" style="margin-top:6px">השאירו פרטים</button></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© 2026 AIO. כל הזכויות שמורות.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
