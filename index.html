@@ -39,8 +39,8 @@
 
   <!-- Hero -->
   <section class="hero" aria-labelledby="hero-title">
-    <div class="container hero-grid wide-shot">
-      <div>
+    <div class="container">
+      <div class="hero-top">
         <h1 id="hero-title">כל קריאות השירות <span>במקום אחד.</span></h1>
         <p class="lead">AIO היא מערכת לניהול קריאות שירות מקצה לקצה: הלקוח פותח קריאה, המערכת משבצת טכנאי, הטכנאי סוגר אותה מהשטח, והחיוב והדוחות מוכנים מעצמם.</p>
         <div class="hero-actions">
@@ -51,7 +51,7 @@
       </div>
 
       <!-- העתק של מסך "רשימת קריאות" במערכת AIO. הנתונים לדוגמה בלבד, בלי שמות אמיתיים של לקוחות או עובדים -->
-      <div class="mockup" role="img" aria-label="מסך רשימת הקריאות במערכת AIO: מדדים של קריאות פתוחות, משויכות לצוות, בטיפול ושהושלמו היום, טבלת קריאות עם סטטוס וטכנאי, ותפריט צד עם לוח שנה, מפה ומסלולים, תורנויות, לקוחות, מלאי, דוחות וחיובים">
+      <div class="mockup" role="img" aria-label="מסך רשימת הקריאות במערכת AIO: שמונה מדדים בראש המסך, וטבלת קריאות עם רשת, לקוח וסניף, תקלה, סוג, סטטוס, שעת ביצוע, מועד פתיחה והטכנאי המשויך עם ראש מצויר בצבע שונה לכל טכנאי. בצד תפריט עם לוח שנה, מפה ומסלולים, תורנויות, לקוחות, מלאי, דוחות וחיובים">
         <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.aio.co.il</span></div>
         <div class="mock-body" aria-hidden="true">
           <div class="mock-side">
@@ -63,34 +63,105 @@
             <div class="grp">נתונים</div>
             <div class="it">ניתוח פעילות</div><div class="it">דוחות</div><div class="it">חיובים והוצאות</div>
             <div class="grp">ניהול מערכת</div>
-            <div class="it">משתמשים</div><div class="it">מצב טכנאי</div>
+            <div class="it">משתמשים</div><div class="it">הגדרות</div><div class="it">מצב טכנאי</div>
           </div>
           <div class="mock-main">
             <div class="mock-top">
               <span class="mock-new">+ קריאה חדשה</span>
               <span class="mock-search">חיפוש רשת, אתר, סניף או מחשב…</span>
+              <span class="mock-dd">כל הלקוחות</span>
+              <span class="mock-dd">כל הטכנאים</span>
               <span class="mock-seg"><span>מחשוב</span><span>הכל</span><span class="on">קופות</span></span>
             </div>
             <div class="mock-kpis">
-              <div class="hl"><small>סה"כ קריאות</small><strong>2,581</strong></div>
-              <div><small>קריאות פתוחות</small><strong>1</strong></div>
-              <div><small>מצוות</small><strong>3</strong></div>
-              <div><small>בטיפול</small><strong>3</strong></div>
-              <div><small>מתוזמנות להיום</small><strong>1</strong></div>
-              <div><small>הושלמו היום</small><strong>4</strong></div>
+              <div class="hl" style="--dot:#cfd3e3"><small>סה"כ קריאות</small><strong>2,581</strong></div>
+              <div style="--dot:#d93636"><small>קריאות פתוחות</small><strong>1</strong></div>
+              <div style="--dot:#6d5cf0"><small>מצוות</small><strong>3</strong></div>
+              <div style="--dot:#2f6bff"><small>בטיפול</small><strong>3</strong></div>
+              <div class="hl" style="--dot:#c18cff"><small>מתוזמנות להיום</small><strong>1</strong></div>
+              <div style="--dot:#7cc7e8"><small>מתוזמן</small><strong>6</strong></div>
+              <div style="--dot:#f2b21b"><small>מושהה</small><strong>1</strong></div>
+              <div style="--dot:#22b573"><small>הושלמו היום</small><strong>4</strong></div>
             </div>
             <div class="mock-list">
-              <div class="mock-list-head">רשימת קריאות <small>מציג 5 מתוך 7</small></div>
-              <div class="mock-row head"><span>מספר</span><span>לקוח / סניף</span><span>תקלה</span><span>סטטוס</span><span>טכנאי</span></div>
-              <div class="mock-row"><span><b>#10634</b><span class="sub">15:11</span></span><span>מרכול השכונה<span class="sub">ראש העין</span></span><span>סורק ברקודים לא עובד<span class="sub">תקלה · קופה 1</span></span><span class="st open">פתוח</span><span class="tech none">שייך לטכנאי</span></div>
-              <div class="mock-row"><span><b>#10633</b><span class="sub">14:32</span></span><span>רשת אופנה<span class="sub">גבעתיים</span></span><span>מדפסת קבלות לא מדפיסה<span class="sub">תקלה · קופה 99</span></span><span class="st team">מצוות</span><span class="tech">יוסי ל.</span></div>
-              <div class="mock-row"><span><b>#10632</b><span class="sub">14:08</span></span><span>קפה הנמל<span class="sub">באר שבע</span></span><span>עמדת קופה לא עולה<span class="sub">תקלה · קופה 2</span></span><span class="st team">מצוות</span><span class="tech">דנה כ.</span></div>
-              <div class="mock-row"><span><b>#10630</b><span class="sub">13:54</span></span><span>מחסני הדר<span class="sub">מודיעין</span></span><span>מדפסת תקולה<span class="sub">תקלה · משרד</span></span><span class="st prog">בטיפול</span><span class="tech">אבי מ.</span></div>
-              <div class="mock-row"><span><b>#10563</b><span class="sub">מתוזמן</span></span><span>בית העסק<span class="sub">חולון</span></span><span>התקנת קופה חדשה<span class="sub">התקנה · 09:00</span></span><span class="st check">בדוק</span><span class="tech">רון ש.</span></div>
+              <div class="mock-list-head">
+                <b>רשימת קריאות</b><span class="cnt">7 פריטים</span>
+                <span class="legend">מקרא: <span><i style="background:#d93636"></i>פתוח</span><span><i style="background:#6d5cf0"></i>מצוות</span><span><i style="background:#2f6bff"></i>בטיפול</span><span><i style="background:#7cc7e8"></i>בדוק</span><span><i style="background:#f2b21b"></i>מושהה</span></span>
+                <span class="pager"><span>הקודם</span><span class="on">דף 1</span><span>הבא</span></span>
+              </div>
+              <div class="mock-row head"><span>מספר</span><span>רשת</span><span>לקוח / סניף</span><span>תקלה</span><span>סוג</span><span>סטטוס</span><span>שעת ביצוע</span><span>פתיחה</span><span>ניהול</span></div>
+              <div class="mock-row">
+                <span class="num"><b>#10634</b><span class="sub"><svg class="mi"><use href="#i-clock"/></svg>15:11</span></span>
+                <span>סופר העיר<span class="sub">קופות</span></span>
+                <span>סניף מרכז<span class="sub">ראש העין</span></span>
+                <span><span class="t">סורק ברקודים לא עובד</span><span class="sub">נפתחה בפורטל · 21.12.2026</span></span>
+                <span><span class="type"><svg class="mi"><use href="#i-wrench"/></svg>תקלה</span></span>
+                <span class="st open">פתוח</span>
+                <span class="date">-</span>
+                <span class="date">21.12<span class="sub">11:11</span></span>
+                <span class="mgr"><span class="tech none">שייך לטכנאי</span></span>
+              </div>
+              <div class="mock-row">
+                <span class="num"><b>#10633</b><span class="sub"><svg class="mi"><use href="#i-clock"/></svg>14:32</span></span>
+                <span>אופנה פלוס<span class="sub">קופות</span></span>
+                <span>קניון גבעתיים<span class="sub">קופה 99</span></span>
+                <span><span class="t">מדפסת קבלות לא מדפיסה</span><span class="sub">נפתחה בטלפון · 21.12.2026</span></span>
+                <span><span class="type"><svg class="mi"><use href="#i-wrench"/></svg>תקלה</span></span>
+                <span class="st team">מצוות</span>
+                <span class="date">-</span>
+                <span class="date">21.12<span class="sub">10:32</span></span>
+                <span class="mgr"><span class="av green"><svg><use href="#i-avatar"/></svg></span><span class="tech">יוסי לוי</span></span>
+              </div>
+              <div class="mock-row">
+                <span class="num"><b>#10632</b><span class="sub"><svg class="mi"><use href="#i-clock"/></svg>14:08</span></span>
+                <span>קפה הנמל<span class="sub">קופות</span></span>
+                <span>סניף באר שבע<span class="sub">קופה 2</span></span>
+                <span><span class="t">עמדת קופה לא עולה</span><span class="sub">נפתחה בפורטל · 21.12.2026</span></span>
+                <span><span class="type"><svg class="mi"><use href="#i-wrench"/></svg>תקלה</span></span>
+                <span class="st team">מצוות</span>
+                <span class="date">-</span>
+                <span class="date">21.12<span class="sub">10:08</span></span>
+                <span class="mgr"><span class="av cyan"><svg><use href="#i-avatar"/></svg></span><span class="tech">דנה כהן</span></span>
+              </div>
+              <div class="mock-row">
+                <span class="num"><b>#10631</b><span class="sub"><svg class="mi"><use href="#i-clock"/></svg>13:54</span></span>
+                <span>קפה הנמל<span class="sub">קופות</span></span>
+                <span>סניף באר שבע<span class="sub">קופה 1</span></span>
+                <span><span class="t">מקלדת וסורק לא עובדים</span><span class="sub">נפתחה בפורטל · 21.12.2026</span></span>
+                <span><span class="type"><svg class="mi"><use href="#i-wrench"/></svg>תקלה</span></span>
+                <span class="st chk">בדוק</span>
+                <span class="date">-</span>
+                <span class="date">21.12<span class="sub">09:54</span></span>
+                <span class="mgr"><span class="av cyan"><svg><use href="#i-avatar"/></svg></span><span class="tech">דנה כהן</span></span>
+              </div>
+              <div class="mock-row">
+                <span class="num"><b>#10630</b><span class="sub"><svg class="mi"><use href="#i-clock"/></svg>13:20</span></span>
+                <span>מחסני הדר<span class="sub">מחשוב</span></span>
+                <span>סניף מודיעין<span class="sub">משרד</span></span>
+                <span><span class="t">מדפסת תקולה</span><span class="sub">נפתחה במייל · 21.12.2026</span></span>
+                <span><span class="type"><svg class="mi"><use href="#i-wrench"/></svg>תקלה</span></span>
+                <span class="st prog">בטיפול</span>
+                <span class="date">-</span>
+                <span class="date">21.12<span class="sub">09:29</span></span>
+                <span class="mgr"><span class="av yellow"><svg><use href="#i-avatar"/></svg></span><span class="tech">אבי מזרחי</span></span>
+              </div>
+              <div class="mock-row">
+                <span class="num"><b>#10563</b><span class="sub"><svg class="mi"><use href="#i-calendar"/></svg>מתוזמן</span></span>
+                <span>בית העסק<span class="sub">קופות</span></span>
+                <span>סניף חולון<span class="sub">עמדה חדשה</span></span>
+                <span><span class="t">התקנת קופה חדשה</span><span class="sub">יום ב׳ 21.12 בשעה 09:00</span></span>
+                <span><span class="type"><svg class="mi"><use href="#i-plug"/></svg>התקנה</span></span>
+                <span class="st chk">בדוק</span>
+                <span class="date">09:00<span class="sub">מתוזמן</span></span>
+                <span class="date">15.12<span class="sub">15:17</span></span>
+                <span class="mgr"><span class="av orange"><svg><use href="#i-avatar"/></svg></span><span class="tech">רון שגיא</span></span>
+              </div>
+              <div class="mock-foot"><span>מציג 1 עד 6 מתוך 7 קריאות</span><span class="pager"><span>הקודם</span><span class="on">דף 1</span><span>הבא</span></span></div>
             </div>
           </div>
         </div>
       </div>
+      <p class="mock-note">מסך רשימת הקריאות במערכת. השמות והנתונים לדוגמה.</p>
     </div>
   </section>
 
