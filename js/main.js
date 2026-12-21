@@ -62,9 +62,10 @@
     '          <div class="field"><label for="c-phone">טלפון <span aria-hidden="true">*</span></label><input id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" pattern="0[0-9\\-]{8,11}" aria-describedby="c-phone-err"><div class="err" id="c-phone-err">נא להזין מספר טלפון תקין, לדוגמה 050-1234567</div></div>' +
     '          <div class="field"><label for="c-email">דוא"ל <span aria-hidden="true">*</span></label><input id="c-email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="c-email-err"><div class="err" id="c-email-err">נא להזין כתובת דוא"ל תקינה</div></div>' +
     '        </div>' +
-    '        <div class="field"><label for="c-topic">נושא הפנייה</label><select id="c-topic" name="topic"><option>הדגמה של המערכת</option><option>שאלה על חבילות ומחירים</option><option>תמיכה טכנית</option><option>שיתוף פעולה</option><option>אחר</option></select></div>' +
+    '        <div class="field"><label for="c-topic">נושא הפנייה</label><select id="c-topic" name="topic"><option>הדגמה של המערכת</option><option>שאלה על חבילות ומחירים</option><option>תמיכה טכנית</option><option>שיתוף פעולה</option><option>ביטול עסקה או מנוי</option><option>פנייה בנושא נגישות</option><option>בקשה לעיון, תיקון או מחיקה של מידע אישי</option><option>אחר</option></select></div>' +
     '        <div class="field"><label for="c-msg">הודעה</label><textarea id="c-msg" name="message"></textarea></div>' +
-    '        <div class="check"><input type="checkbox" id="c-consent" name="marketing"><label for="c-consent">אני מאשר/ת קבלת עדכונים ודיוור שיווקי מ-AIO</label></div>' +
+    '        <p class="form-privacy">הפרטים ישמשו רק כדי לחזור אליך בנושא הפנייה. אינך חייב/ת למסור אותם לפי חוק, אבל בלעדיהם לא נוכל לחזור אליך. פרטים ב<a href="privacy.html">מדיניות הפרטיות</a>.</p>' +
+    '        <div class="check"><input type="checkbox" id="c-consent" name="marketing"><label for="c-consent">אני מסכים/ה לקבל עדכונים ודיוור שיווקי מ-AIO בדוא"ל וב-SMS (לא חובה, אפשר להסיר בכל עת)</label></div>' +
     '        <button type="submit" class="btn btn-primary btn-block">שליחה</button>' +
     '      </form>' +
     '      <div class="form-success" role="status" tabindex="-1"><div class="big" aria-hidden="true">✓</div><h3>תודה, הפנייה התקבלה!</h3><p>נציג AIO יחזור אליכם בהקדם.</p><button type="button" class="btn btn-ghost" data-close>סגירה</button></div>' +
@@ -89,6 +90,7 @@
     '          <div class="field"><label for="t-email">דוא"ל <span aria-hidden="true">*</span></label><input id="t-email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="t-email-err"><div class="err" id="t-email-err">נא להזין כתובת דוא"ל תקינה</div></div>' +
     '        </div>' +
     '        <div class="field"><label for="t-techs">כמה טכנאים יש בצוות?</label><select id="t-techs" name="techs"><option>1–3</option><option>4–10</option><option>11–25</option><option>יותר מ-25</option></select></div>' +
+    '        <p class="form-privacy">הפרטים ישמשו לפתיחת חשבון הניסיון ולליווי שלך בתקופת הניסיון. אינך חייב/ת למסור אותם לפי חוק, אבל בלעדיהם לא נוכל לפתוח חשבון. פרטים ב<a href="privacy.html">מדיניות הפרטיות</a>.</p>' +
     '        <div class="check"><input type="checkbox" id="t-terms" name="terms" required aria-required="true" aria-describedby="t-terms-err"><label for="t-terms">קראתי ואני מסכים/ה ל<a href="terms.html">תנאי השימוש</a> ול<a href="privacy.html">מדיניות הפרטיות</a></label></div>' +
     '        <div class="field" style="margin-top:-10px"><div class="err" id="t-terms-err">יש לאשר את תנאי השימוש</div></div>' +
     '        <button type="submit" class="btn btn-primary btn-block">פתיחת חשבון ניסיון</button>' +
@@ -261,7 +263,10 @@
         el.textContent = yearly ? el.getAttribute('data-year') : el.getAttribute('data-month');
       });
       Array.prototype.forEach.call(document.querySelectorAll('[data-billing-note]'), function (el) {
-        el.textContent = yearly ? 'לחודש, בחיוב שנתי. לא כולל מע"מ' : 'לחודש, בחיוב חודשי. לא כולל מע"מ';
+        var p = el.closest('.plan').querySelector('[data-month]');
+        var base = +(yearly ? p.getAttribute('data-year') : p.getAttribute('data-month'));
+        var withVat = (Math.round(base * 1.18 * 100) / 100).toLocaleString('he-IL', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        el.textContent = (yearly ? 'לחודש, בחיוב שנתי מראש. ' : 'לחודש, בחיוב חודשי. ') + 'לפני מע"מ. כולל מע"מ (18%): ₪' + withVat + ' לחודש';
       });
       Array.prototype.forEach.call(document.querySelectorAll('a[data-plan]'), function (a) {
         a.href = 'checkout.html?plan=' + a.getAttribute('data-plan') + '&billing=' + (yearly ? 'year' : 'month');

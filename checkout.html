@@ -73,15 +73,28 @@
 
           <h2 style="font-size:24px;margin-top:24px">3. תשלום</h2>
           <p class="notice" role="note">התשלום יתבצע בדף מאובטח של חברת הסליקה (למשל Cardcom, Tranzila או Meshulam). פרטי האשראי לא נשמרים באתר AIO. <b>בגרסת הפרויקט הזו החיבור לסליקה הוא הדמיה.</b></p>
-          <div class="check"><input type="checkbox" id="co-terms" name="terms" required aria-required="true" aria-describedby="co-terms-err"><label for="co-terms">קראתי ואני מסכים/ה ל<a href="terms.html">תנאי השימוש</a> ול<a href="privacy.html">מדיניות הפרטיות</a></label></div>
+          <section class="disclosure" aria-labelledby="disc-title">
+            <h3 id="disc-title">פרטי העסקה, לפני התשלום</h3>
+            <ul>
+              <li><b>מי מוכר:</b> אפליקציה פתרונות מחושבים, ח.פ. 514872308, הכשרת הישוב 34, ראשון לציון. טלפון 03-9417175, דוא"ל office@appc.co.il.</li>
+              <li><b>מה רוכשים:</b> מנוי לשירות הענן AIO לניהול קריאות שירות, בחבילה שנבחרה בשלב 1.</li>
+              <li><b>מחיר:</b> הסכום הכולל, כולל מע"מ, מופיע ב"סיכום הזמנה". אין דמי הקמה.</li>
+              <li><b>חיוב וחידוש:</b> המנוי מתחדש אוטומטית בכל מחזור חיוב (חודשי או שנתי) עד לביטולו. לפני חידוש מנוי שנתי תישלח תזכורת בדוא"ל.</li>
+              <li><b>ביטול:</b> אפשר לבטל בתוך 14 יום מיום העסקה ולקבל החזר, בניכוי דמי ביטול של 5% או 100 ₪, הנמוך מביניהם. מנוי חודשי אפשר לבטל בכל עת, והביטול נכנס לתוקף בסוף החודש. הביטול נעשה בטופס צור קשר, בדוא"ל או בטלפון. <a href="terms.html#cancel">כל תנאי הביטול</a></li>
+              <li><b>אחרי התשלום:</b> יישלחו אליך בדוא"ל פרטי הכניסה, מסמך עם פרטי העסקה וחשבונית מס.</li>
+            </ul>
+          </section>
+          <p class="form-privacy">הפרטים בטופס נחוצים להפקת החשבונית ולפתיחת החשבון. אינך חייב/ת למסור אותם לפי חוק, אבל בלעדיהם לא נוכל להשלים את הרכישה. הם יישמרו אצל אפליקציה פתרונות מחושבים ויועברו רק לספקים שנדרשים לשירות (סליקה ואחסון). ניתן לעיין בהם, לתקן או למחוק אותם. פרטים ב<a href="privacy.html">מדיניות הפרטיות</a>.</p>
+          <div class="check"><input type="checkbox" id="co-terms" name="terms" required aria-required="true" aria-describedby="co-terms-err"><label for="co-terms">קראתי ואני מסכים/ה ל<a href="terms.html">תנאי השימוש</a>, ל<a href="terms.html#cancel">תנאי הביטול</a> ול<a href="privacy.html">מדיניות הפרטיות</a></label></div>
           <div class="field" style="margin-top:-10px"><div class="err" id="co-terms-err">יש לאשר את תנאי השימוש</div></div>
+          <div class="check"><input type="checkbox" id="co-marketing" name="marketing"><label for="co-marketing">אני מסכים/ה לקבל עדכונים ודיוור שיווקי מ-AIO בדוא"ל וב-SMS (לא חובה, אפשר להסיר בכל עת)</label></div>
           <button type="submit" class="btn btn-primary btn-lg btn-block">המשך לתשלום מאובטח</button>
           <p class="secure"><svg aria-hidden="true" width="20" height="20"><use href="#i-lock"/></svg> חיבור מוצפן · ביטול מנוי חודשי בכל רגע</p>
         </form>
         <div class="form-success" role="status" tabindex="-1">
           <div class="big" aria-hidden="true">✓</div>
           <h3>ההזמנה נקלטה</h3>
-          <p>בגרסה החיה, בשלב הזה הלקוח מועבר לדף התשלום של חברת הסליקה. אחרי התשלום נשלחים אליו פרטי הכניסה למערכת וחשבונית מס.</p>
+          <p>בגרסה החיה, בשלב הזה הלקוח מועבר לדף התשלום של חברת הסליקה. אחרי התשלום נשלחים אליו בדוא"ל פרטי הכניסה למערכת, מסמך עם פרטי העסקה ותנאי הביטול, וחשבונית מס.</p>
           <a class="btn btn-ghost" href="index.html">חזרה לדף הבית</a>
         </div>
       </div>
@@ -104,19 +117,19 @@
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <h4>AIO</h4>
+      <h2 class="foot-h">AIO</h2>
       <p>All In One. מערכת לניהול קריאות שירות, טכנאים, חוזים וחיובים לחברות שירות ותמיכה.</p>
     </div>
     <div>
-      <h4>המערכת</h4>
+      <h2 class="foot-h">המערכת</h2>
       <ul><li><a href="features.html">הכלים במערכת</a></li><li><a href="pricing.html">חבילות ומחירים</a></li><li><a href="checkout.html">רכישה</a></li></ul>
     </div>
     <div>
-      <h4>מידע</h4>
-      <ul><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="terms.html">תנאי שימוש</a></li></ul>
+      <h2 class="foot-h">מידע</h2>
+      <ul><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="terms.html">תנאי שימוש</a></li><li><a href="terms.html#cancel">ביטול עסקה ומנוי</a></li></ul>
     </div>
     <div>
-      <h4>יצירת קשר</h4>
+      <h2 class="foot-h">יצירת קשר</h2>
       <ul>
         <li><a href="tel:03-9417175">טלפון: 03-9417175</a></li>
         <li><a href="mailto:office@appc.co.il">office@appc.co.il</a></li>
@@ -124,7 +137,7 @@
       </ul>
     </div>
   </div>
-  <p class="copy">© 2026 AIO. כל הזכויות שמורות.</p>
+  <p class="copy">AIO מופעלת על ידי אפליקציה פתרונות מחושבים, ח.פ. 514872308 · הכשרת הישוב 34, ראשון לציון · 03-9417175 · office@appc.co.il<br>© 2026 כל הזכויות שמורות.</p>
 </footer>
 
 <script src="js/main.js"></script>
